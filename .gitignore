@@ -10,6 +10,9 @@ instance/
 # Uploads (local attachment store; ephemeral)
 uploads/
 
+# Sandbox-only screenshot helper (hardcoded browser path)
+shoot.py
+
 # Python
 __pycache__/
 *.pyc
