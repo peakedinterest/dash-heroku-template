@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Log in — Security Incident Recorder{% endblock %}
+{% block content %}
+  <h1>Security Incident Recorder</h1>
+  <p class="muted">Sign in to record and review incidents.</p>
+  <form method="post" action="{{ url_for('login') }}">
+    {{ form.hidden_tag() }}
+    {{ form.username.label }}
+    {{ form.username(autofocus=true) }}
+    {{ form.password.label }}
+    {{ form.password() }}
+    {{ form.submit() }}
+  </form>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Create user — Security Incident Recorder{% endblock %}
+{% block card_class %}wide{% endblock %}
+{% block content %}
+  <h1>Create user</h1>
+  <p class="muted">Admins only. Assign a role and the sites this user may access.</p>
+  <form method="post" action="{{ url_for('register') }}">
+    {{ form.hidden_tag() }}
+    {{ form.username.label }}
+    {{ form.username() }}
+    {{ form.email.label }}
+    {{ form.email() }}
+    {{ form.password.label }}
+    {{ form.password() }}
+    {{ form.confirm.label }}
+    {{ form.confirm() }}
+    {{ form.role.label }}
+    {{ form.role() }}
+    {{ form.sites.label }}
+    {{ form.sites() }}
+    <p class="muted">Hold Ctrl/Cmd to select multiple sites. Admins can access all sites regardless.</p>
+    {{ form.submit() }}
+  </form>
+  <p class="muted" style="margin-top:1rem;"><a href="{{ url_for('index') if false else '/app/incidents' }}">&larr; Back to app</a></p>
+{% endblock %}

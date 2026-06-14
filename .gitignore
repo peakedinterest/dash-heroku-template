@@ -1,0 +1,22 @@
+# Databases
+*.db
+*.sqlite3
+incidents.db
+instance/
+
+# Secrets / env
+.env
+
+# Uploads (local attachment store; ephemeral)
+uploads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Migrations local cache (keep versions/ committed; ignore nothing else by default)
